@@ -1,0 +1,16 @@
+{
+  "name": "spoof",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "bind.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node bind.js"
+  },
+  "dependencies": {
+    "https-proxy-agent": "^9.1.0"
+  }
+}
